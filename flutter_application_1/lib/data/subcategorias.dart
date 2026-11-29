@@ -1,6 +1,12 @@
 class Subcategorias {
   static const Map<String, List<String>> dados = {
-    'Coxinha': ['Coxinha de frango', 'Coxinha de costela'],
+    'Coxinhas': ['Coxinha de frango', 'Coxinha de costela'],
+
+    'Trouxinhas': [
+      'Trouxinha de Carne',
+      'Trouxinha de Frango',
+      'Trouxinha de 4 Queijos',
+    ],
   };
 }
 
