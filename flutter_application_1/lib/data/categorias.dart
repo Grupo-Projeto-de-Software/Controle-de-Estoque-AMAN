@@ -30,6 +30,20 @@ class Categorias {
       'Café',
       'Água',
     ],
+     
+    'Doces': [
+      'KitKat',
+      'Bolo',
+      'Pirulito grande',
+      'Pirulito pequeno',
+      'Paçoca',
+      'Cocada',
+      'Doce de leite',
+      'Bolacha Calipso',
+      'Sorvete de pote',
+      'Fatia de bolo simples',
+      'Fatia de bolo recheado',
+    ],
 
     'Outros produtos': [
       'Lanche natural',
