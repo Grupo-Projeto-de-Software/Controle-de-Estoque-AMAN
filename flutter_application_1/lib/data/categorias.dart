@@ -35,8 +35,6 @@ class Categorias {
       'Lanche natural',
       'Salada de frutas',
       'Marmitas',
-      'Tridents',
-      'Mentos',
     ],
   };
 }
