@@ -20,7 +20,7 @@ class Categorias {
     ],
 
     'Bebidas': [
-      'Coca-cola',
+      'Coca-Cola',
       'Sprite',
       'Fanta',
       'Schweppes',
@@ -29,6 +29,20 @@ class Categorias {
       'Sodas italianas',
       'Café',
       'Água',
+    ],
+
+    'Doces': [
+      'Trident',
+      'Mentos',
+      'Pirulito Grande',
+      'Pirulito Pequeno',
+      'Paçoca',
+      'Cocada',
+      'Doce de Leite',
+      'Bolacha Calypso',
+      'Sorvete de Potinho',
+      'Fatia de Bolo Simples',
+      'Fatia de Bolo Recheado',
     ],
 
     'Outros produtos': [
