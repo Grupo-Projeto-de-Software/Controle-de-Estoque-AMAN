@@ -45,7 +45,7 @@ class InitialPage extends StatelessWidget {
 
           Row(
             children: [
-              Expanded(child: criarBotaoCategoria(context, 'Salgados Fritos')),
+              Expanded(child: criarBotaoCategoria(context, 'Salgados fritos')),
               Expanded(child: criarBotaoCategoria(context, "Salgados assados")),
               Expanded(child: criarBotaoCategoria(context, "Bebidas")),
               Expanded(child: criarBotaoCategoria(context, 'Doces')),

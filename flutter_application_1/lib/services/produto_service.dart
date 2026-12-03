@@ -27,6 +27,26 @@ class ProdutoService {
     return consulta.docs.map((doc) => doc.data()).toList();
   }
 
+  Stream<QuerySnapshot<Map<String, dynamic>>> buscarProdutosPorSubcategoria({
+    required String categoria,
+    required String subcategoria,
+  }) {
+    return _db
+        .collection('produtos')
+        .where('categoria', isEqualTo: categoria)
+        .where('subcategoria', isEqualTo: subcategoria)
+        .snapshots();
+  }
+
+  Future<void> atualizarQuantidade({
+    required String id,
+    required int novaQuantidade,
+  }) async {
+    await _db.collection('produtos').doc(id).update({
+      'quantidade': novaQuantidade,
+    });
+  }
+
   Future<void> atualizarProduto({
     required String id,
     required String nomeProduto,
